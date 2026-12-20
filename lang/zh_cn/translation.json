@@ -128,5 +128,18 @@
     "pay_insufficient": "<#eb3434>你的金币不足！<#c5cdd9>（需要 {0}）",
     "pay_failed": "<#eb3434>付款失败，请查看服务器控制台了解详情。",
     "pay_sent": "<#c2fc03>你向 <reset>{0}</reset> 支付了 <white>{1}</white> 金币。",
-    "pay_received": "<#c2fc03>你收到了来自 <reset>{0}</reset> 的 <white>{1}</white> 金币。"
+    "pay_received": "<#c2fc03>你收到了来自 <reset>{0}</reset> 的 <white>{1}</white> 金币。",
+    "teleport_already_pending": "<#eb3434>请等待当前传送结束后再使用传送功能。",
+    "teleport_warmup": "<#c5cdd9>将在 <white>{0}</white> 秒后传送至 <white>{1}</white>，请不要移动。",
+    "teleport_moved": "<#eb3434>你移动的距离过远，传送已取消。",
+    "teleport_target_unavailable": "<#eb3434>传送失败，无法获取目标位置。",
+    "teleport_failed": "<#eb3434>传送失败，请稍后再试。",
+    "teleport_success": "<#c2fc03>已将你传送至 <white>{0}</white>。",
+    "rtp_location_unavailable": "<#eb3434>传送失败，未找到安全位置，请稍后重试。",
+    "rtp_queued": "<#c5cdd9>你已加入随机传送队列。下一位玩家使用 /rtp 时，你将被一起传送。",
+    "rtp_finished": "<#c2fc03>随机传送完成，地形加载可能需要一点时间。",
+    "rtp_already_queued": "<#eb3434>你已在随机传送队列中。",
+    "rtp_with": "<#c5cdd9>你将与 {0} 一起随机传送。",
+    "cooldown_active": "<#eb3434>此功能正在冷却中，请等待 <white>{0}</white> 秒后再试。",
+    "rtp_finding": "<#c5cdd9>正在寻找可用的传送位置……"
 }

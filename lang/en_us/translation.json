@@ -128,5 +128,18 @@
     "pay_insufficient": "<#eb3434>You do not have enough coins! <#c5cdd9>(Need {0})",
     "pay_failed": "<#eb3434>The payment failed. Check the server console for details.",
     "pay_sent": "<#c2fc03>You paid <white>{1}</white> coins to <reset>{0}</reset>.",
-    "pay_received": "<#c2fc03>You received <white>{1}</white> coins from <reset>{0}</reset>."
+    "pay_received": "<#c2fc03>You received <white>{1}</white> coins from <reset>{0}</reset>.",
+    "teleport_already_pending": "<#eb3434>Wait for your current teleport to finish before starting another.",
+    "teleport_warmup": "<#c5cdd9>Teleporting to <white>{1}</white> in <white>{0}</white> seconds. Please do not move.",
+    "teleport_moved": "<#eb3434>Teleport cancelled because you moved too far.",
+    "teleport_target_unavailable": "<#eb3434>Teleport failed. The destination is unavailable.",
+    "teleport_failed": "<#eb3434>Teleport failed. Please try again later.",
+    "teleport_success": "<#c2fc03>Teleported to <white>{0}</white>.",
+    "rtp_queued": "<#c5cdd9>You have joined the random teleport queue. You'll be teleported when the next player uses /rtp.",
+    "rtp_finished": "<#c2fc03>Random teleportation complete. The terrain may take a moment to load.",
+    "rtp_location_unavailable": "<#eb3434>Teleport failed. No safe location was found. Please try again later.",
+    "rtp_already_queued": "<#eb3434>You are already in the RTP queue.",
+    "rtp_with": "<#c5cdd9>You will be RTP'ed with {0}.",
+    "cooldown_active": "<#eb3434>This feature is on cooldown. Please wait <white>{0}</white> seconds before trying again.",
+    "rtp_finding": "<#c5cdd9>Attempting to find a location to teleport..."
 }
