@@ -1,4 +1,5 @@
 {
+    "dialog_player_selector_prompt": "Please select a player...",
     "moderation_no_active": "<#c5cdd9>That player has no active punishment of this type.",
     "moderation_open_report": "Click to view report",
     "moderation_status_not_accepted": "Open",
@@ -200,5 +201,10 @@
     "moderation_notice_id": "<white>Punishment ID: <yellow>",
     "moderation_notice_remaining": "<white>Time remaining: <#c2fc03>",
     "moderation_remaining_time": "<#c2fc03>{0}d {1}h {2}m",
-    "moderation_notice_contact": "<white>Contact a server administrator if you have questions.<newline>Official QQ group: <light_purple>1070510963"
+    "moderation_notice_contact": "<white>Contact a server administrator if you have questions.<newline>Official QQ group: <light_purple>1070510963",
+    "moderation_years": "Years",
+    "moderation_months": "Months",
+    "moderation_days": "Days",
+    "moderation_type_ip_ban": "IP ban",
+    "moderation_ip_missing": "No IP address is available for this player."
 }

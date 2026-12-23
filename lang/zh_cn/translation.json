@@ -1,4 +1,5 @@
 {
+    "dialog_player_selector_prompt": "请选择一个玩家……",
     "moderation_no_active": "<#c5cdd9>该玩家没有此类型的有效处罚。",
     "moderation_open_report": "点击查看举报",
     "moderation_status_not_accepted": "待处理",
@@ -200,5 +201,10 @@
     "moderation_notice_id": "<white>处罚 ID：<yellow>",
     "moderation_notice_remaining": "<white>剩余时间：<#c2fc03>",
     "moderation_remaining_time": "<#c2fc03>{0} 天 {1} 小时 {2} 分钟",
-    "moderation_notice_contact": "<white>如有疑问，请联系服务器管理员。<newline>官方 QQ 交流群：<light_purple>1070510963"
+    "moderation_notice_contact": "<white>如有疑问，请联系服务器管理员。<newline>官方 QQ 交流群：<light_purple>1070510963",
+    "moderation_years": "年",
+    "moderation_months": "月",
+    "moderation_days": "日",
+    "moderation_type_ip_ban": "IP 封禁",
+    "moderation_ip_missing": "没有该玩家的 IP 记录，无法执行 IP 封禁。"
 }
