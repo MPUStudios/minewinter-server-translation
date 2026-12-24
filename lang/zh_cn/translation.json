@@ -206,5 +206,6 @@
     "moderation_months": "月",
     "moderation_days": "日",
     "moderation_type_ip_ban": "IP 封禁",
-    "moderation_ip_missing": "没有该玩家的 IP 记录，无法执行 IP 封禁。"
+    "moderation_ip_missing": "没有该玩家的 IP 记录，无法执行 IP 封禁。",
+    "moderation_report_id": "举报 ID："
 }

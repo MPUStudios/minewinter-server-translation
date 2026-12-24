@@ -206,5 +206,6 @@
     "moderation_months": "Months",
     "moderation_days": "Days",
     "moderation_type_ip_ban": "IP ban",
-    "moderation_ip_missing": "No IP address is available for this player."
+    "moderation_ip_missing": "No IP address is available for this player.",
+    "moderation_report_id": "Report ID: "
 }
