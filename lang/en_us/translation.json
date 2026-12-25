@@ -44,6 +44,8 @@
     "moderation_hours": "Duration (hours)",
     "moderation_permanent": "<#03fcb1>Permanent",
     "moderation_invalid": "<#eb3434>Invalid input or punishment already revoked.",
+    "moderation_queued": "<#03fcb1>Punishment queued for server processing.",
+    "moderation_immediate": "Process as soon as possible",
     "moderation_punished": "<#c2fc01>Punishment created.",
     "moderation_history": "<#03fcb1>Punishment history",
     "moderation_history_entry": "{0}",
@@ -86,6 +88,7 @@
     "dialog_account_authentication_error_reason_password_requires_letters_and_numbers": "<#eb3434>Your password must contain both letters and numbers.",
     "dialog_account_authentication_error_reason_password_weak": "<#eb3434>Your password is too weak! Please set a stronger password.",
     "dialog_account_authentication_error_reason_wrong_password": "<#eb3434>Incorrect password. To recover your account, visit <aqua><u>minewinter.net</u></aqua>.",
+    "dialog_account_authentication_error_reason_email_already_used": "<#eb3434>This email address is already in use.",
     "dialog_account_authentication_error_reason_email_invalid": "<#eb3434>Invalid email address.",
     "dialog_account_registration_successful_title": "Registration Successful",
     "dialog_account_registration_successful_body_info_line": "<#c2fc03>Your account has been successfully created! Enjoy your adventure!",
@@ -216,10 +219,10 @@
     "tpa_sent_here": "<#c2fc03>Invited <white>{0}</white> to teleport to you. The request expires in {1} seconds.",
     "tpa_received": "<#fcf803><white>{0}</white> wants to teleport to you. You have {1} seconds to respond.",
     "tpa_received_here": "<#fcf803><white>{0}</white> invites you to teleport to them. You have {1} seconds to respond.",
-    "tpa_list_empty": "<#c5cdd9>You have no pending teleport requests.",
-    "tpa_list_header": "<#fcf803>Pending teleport requests: {0}",
-    "tpa_list_here": "<#fcf803>{0} invites you to teleport to them.",
-    "tpa_list_to": "<#fcf803>{0} wants to teleport to you.",
+    "tpa_list_empty": "<dark_gray>[<yellow>!<dark_gray>] <#fcf803>You have no pending teleport requests!",
+    "tpa_list_header": "<dark_gray>[<green>!<dark_gray>] <#fcf803>Pending teleport requests ({0}):",
+    "tpa_list_here": "<white>{0} <gray>(invites you to teleport)",
+    "tpa_list_to": "<white>{0}",
     "tpa_missing": "<#eb3434>That request does not exist or has expired. Use /tpalist to see pending requests.",
     "tpa_sender_offline": "<#eb3434>The player who sent this request is offline.",
     "tpa_denied": "<#c5cdd9>You declined the teleport request from {0}.",
@@ -229,7 +232,10 @@
     "tpa_cancelled_offline": "<#c5cdd9>The teleport request was cancelled because the other player disconnected.",
     "tpa_expired_sender": "<#c5cdd9>Your teleport request to {0} expired.",
     "tpa_expired_recipient": "<#c5cdd9>The teleport request from {0} expired.",
-    "tpa_button_accept": "<green>[Accept]</green>",
+    "tpa_button_accept": "<#03fcb1>[/_Click to accept]",
+    "tpa_list_accept": "<#03fcb1>[/_]",
+    "tpa_list_entry_prefix": "<dark_gray>[<green>!<dark_gray>] <reset>",
+    "tpa_accept_hover": "<yellow>Click to accept this teleport request!",
     "tpa_button_deny": "<red>[Decline]</red>",
     "world_border_login_relocated": "<#fcf803>Your login location was outside the world border; you have been moved to a safe location inside it.",
     "world_border_login_failed": "<#eb3434>Could not find a safe location inside the world border. Please contact an administrator.",
@@ -285,6 +291,8 @@
     "market_sync_required": "<#eb3434>Market escrow requires synchronous player saves. Contact an administrator.",
     "market_auction_total_lore": "<gray>Total  <gold>{0} coins",
     "market_order_unit_lore": "<gray>Unit price  <gold>{0} coins",
+    "market_order_delivered_lore": "<gray>Delivered  <white>{0} / {1}",
+    "market_creator_lore": "<gray>Creator  <white>{0}",
     "market_listing_quantity_lore": "<gray>Quantity  <white>{0}",
     "market_auction_price": "<gold>{0} coins total</gold> <gray>· quantity {1}",
     "market_auction_cancel_click": "<green>▶ <yellow>Click to cancel the listing",
@@ -320,5 +328,78 @@
     "market_order_side_sell": "<gray>Type  <aqua>Sell order",
     "market_order_side_buy": "<gray>Type  <aqua>Buy order",
     "market_worth_best_ask": "<#c5cdd9>Lowest player offer: <gold>{0}</gold> coins for {1} items. Checked: {2}.",
-    "market_worth_no_ask": "<#c5cdd9>No matching active player sell offer was found."
+    "market_worth_no_ask": "<#c5cdd9>No matching active player sell offer was found.",
+    "market_auction_own_lore": [
+        "<gray>Creator  <white>{0}",
+        "<gray>Total  <gold>{1} coins",
+        "<gray>Quantity  <white>{2}",
+        "",
+        "<green>▶ <yellow>Click to cancel the listing"
+    ],
+    "market_order_buy_own_lore": [
+        "<gray>Type  <aqua>Buy order",
+        "<gray>Creator  <white>{0}",
+        "<gray>Unit price  <gold>{1} coins",
+        "<gray>Quantity  <white>{2}",
+        "<gray>Delivered  <white>{3} / {4}",
+        "",
+        "<green>▶ <yellow>Click to cancel the order"
+    ],
+    "market_order_sell_own_lore": [
+        "<gray>Type  <aqua>Sell order",
+        "<gray>Creator  <white>{0}",
+        "<gray>Unit price  <gold>{1} coins",
+        "<gray>Quantity  <white>{2}",
+        "",
+        "<green>▶ <yellow>Click to cancel the order"
+    ],
+    "market_auction_other_lore": [
+        "<gray>Creator  <white>{0}",
+        "<gray>Total  <gold>{1} coins",
+        "<gray>Quantity  <white>{2}",
+        "",
+        "<green>▶ <yellow>Click to purchase"
+    ],
+    "market_order_buy_other_lore": [
+        "<gray>Type  <aqua>Buy order",
+        "<gray>Creator  <white>{0}",
+        "<gray>Unit price  <gold>{1} coins",
+        "<gray>Quantity  <white>{2}",
+        "<gray>Delivered  <white>{3} / {4}",
+        "",
+        "<green>▶ <yellow>Hold a matching item and click to sell"
+    ],
+    "market_order_sell_other_lore": [
+        "<gray>Type  <aqua>Sell order",
+        "<gray>Creator  <white>{0}",
+        "<gray>Unit price  <gold>{1} coins",
+        "<gray>Quantity  <white>{2}",
+        "",
+        "<green>▶ <yellow>Click to purchase"
+    ],
+    "market_claim_lore": [
+        "<green>▶ <yellow>Click to claim"
+    ],
+    "market_claim_overflow_lore": [
+        "<gray>Quantity  <white>{0}",
+        "",
+        "<green>▶ <yellow>Click to claim"
+    ],
+    "market_escrow_lore": [
+        "<green>▶ <yellow>Click to move to your claims"
+    ],
+    "market_escrow_overflow_lore": [
+        "<gray>Quantity  <white>{0}",
+        "",
+        "<green>▶ <yellow>Click to move to your claims"
+    ],
+    "market_price_item_lore": [
+        "<gray>Buyback price  <gold>{0} coins each",
+        "<gray>Daily budget  <white>{1} coins",
+        "",
+        "<dark_gray>Prices and demand may change"
+    ],
+    "market_price_notice_lore": [
+        "<dark_gray>Prices and demand may change"
+    ]
 }

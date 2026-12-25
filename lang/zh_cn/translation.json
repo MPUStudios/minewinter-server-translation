@@ -44,6 +44,8 @@
     "moderation_hours": "时长（小时）",
     "moderation_permanent": "<#03fcb1>永久处罚",
     "moderation_invalid": "<#eb3434>输入无效或处罚已撤销。",
+    "moderation_queued": "<#03fcb1>处罚已加入队列，将由服务器执行。",
+    "moderation_immediate": "尽快执行",
     "moderation_punished": "<#c2fc01>处罚已创建。",
     "moderation_history": "<#03fcb1>处罚记录",
     "moderation_history_entry": "{0}",
@@ -86,6 +88,7 @@
     "dialog_account_authentication_error_reason_password_requires_letters_and_numbers": "<#eb3434>你的密码必须同时包含字母和数字。",
     "dialog_account_authentication_error_reason_password_weak": "<#eb3434>你的密码太弱！请设置一个更强的密码。",
     "dialog_account_authentication_error_reason_wrong_password": "<#eb3434>密码错误。如需恢复账户，请前往 <aqua><u>minewinter.net</u></aqua>。",
+    "dialog_account_authentication_error_reason_email_already_used": "<#eb3434>该邮箱已被其他账号使用。",
     "dialog_account_authentication_error_reason_email_invalid": "<#eb3434>无效的电子邮箱地址。",
     "dialog_account_registration_successful_title": "注册成功",
     "dialog_account_registration_successful_body_info_line": "<#c2fc03>你的账户已成功创建！祝你冒险愉快！",
@@ -216,10 +219,10 @@
     "tpa_sent_here": "<#c2fc03>已邀请 <white>{0}</white> 传送到你身边，请求将在 {1} 秒后过期。",
     "tpa_received": "<#fcf803><white>{0}</white> 希望传送到你身边，你有 {1} 秒时间处理请求。",
     "tpa_received_here": "<#fcf803><white>{0}</white> 邀请你传送到其身边，你有 {1} 秒时间处理请求。",
-    "tpa_list_empty": "<#c5cdd9>你没有待处理的传送请求。",
-    "tpa_list_header": "<#fcf803>待处理的传送请求：{0}",
-    "tpa_list_here": "<#fcf803>{0} 邀请你传送到其身边。",
-    "tpa_list_to": "<#fcf803>{0} 希望传送到你身边。",
+    "tpa_list_empty": "<dark_gray>[<yellow>!<dark_gray>] <#fcf803>当前没有待处理的传送请求！",
+    "tpa_list_header": "<dark_gray>[<green>!<dark_gray>] <#fcf803>待处理的传送请求（{0}）：",
+    "tpa_list_here": "<white>{0} <gray>（邀请你传送）",
+    "tpa_list_to": "<white>{0}",
     "tpa_missing": "<#eb3434>该请求不存在或已过期。使用 /tpalist 查看待处理请求。",
     "tpa_sender_offline": "<#eb3434>发送请求的玩家已离线。",
     "tpa_denied": "<#c5cdd9>你拒绝了 {0} 的传送请求。",
@@ -229,7 +232,10 @@
     "tpa_cancelled_offline": "<#c5cdd9>对方已断开连接，传送请求已取消。",
     "tpa_expired_sender": "<#c5cdd9>你向 {0} 发送的传送请求已过期。",
     "tpa_expired_recipient": "<#c5cdd9>{0} 向你发送的传送请求已过期。",
-    "tpa_button_accept": "<green>[接受]</green>",
+    "tpa_button_accept": "<#03fcb1>[/_点击接受]",
+    "tpa_list_accept": "<#03fcb1>[/_]",
+    "tpa_list_entry_prefix": "<dark_gray>[<green>!<dark_gray>] <reset>",
+    "tpa_accept_hover": "<yellow>点击接受此传送请求！",
     "tpa_button_deny": "<red>[拒绝]</red>",
     "world_border_login_relocated": "<#fcf803>登录位置在世界边界外，已将你传送回边界内的安全位置。",
     "world_border_login_failed": "<#eb3434>无法找到边界内的安全位置，请联系管理员。",
@@ -285,6 +291,8 @@
     "market_sync_required": "<#eb3434>市场托管需要同步玩家存档，请联系管理员。",
     "market_auction_total_lore": "<gray>总价  <gold>{0} 金币",
     "market_order_unit_lore": "<gray>单价  <gold>{0} 金币",
+    "market_order_delivered_lore": "<gray>已交付  <white>{0} / {1}",
+    "market_creator_lore": "<gray>创建者  <white>{0}",
     "market_listing_quantity_lore": "<gray>数量  <white>{0}",
     "market_auction_price": "<gold>总价 {0} 金币</gold> <gray>· 数量 {1}",
     "market_auction_cancel_click": "<green>▶ <yellow>点击撤销挂单",
@@ -320,5 +328,78 @@
     "market_order_side_sell": "<gray>类型  <aqua>卖单",
     "market_order_side_buy": "<gray>类型  <aqua>买单",
     "market_worth_best_ask": "<#c5cdd9>最低玩家报价：<gold>{0}</gold> 金币购买 {1} 个。查询时间：{2}。",
-    "market_worth_no_ask": "<#c5cdd9>没有找到匹配的有效玩家出售报价。"
+    "market_worth_no_ask": "<#c5cdd9>没有找到匹配的有效玩家出售报价。",
+    "market_auction_own_lore": [
+        "<gray>创建者  <white>{0}",
+        "<gray>总价  <gold>{1} 金币",
+        "<gray>数量  <white>{2}",
+        "",
+        "<green>▶ <yellow>点击撤销挂单"
+    ],
+    "market_order_buy_own_lore": [
+        "<gray>类型  <aqua>买单",
+        "<gray>创建者  <white>{0}",
+        "<gray>单价  <gold>{1} 金币",
+        "<gray>数量  <white>{2}",
+        "<gray>已交付  <white>{3} / {4}",
+        "",
+        "<green>▶ <yellow>点击撤销订单"
+    ],
+    "market_order_sell_own_lore": [
+        "<gray>类型  <aqua>卖单",
+        "<gray>创建者  <white>{0}",
+        "<gray>单价  <gold>{1} 金币",
+        "<gray>数量  <white>{2}",
+        "",
+        "<green>▶ <yellow>点击撤销订单"
+    ],
+    "market_auction_other_lore": [
+        "<gray>创建者  <white>{0}",
+        "<gray>总价  <gold>{1} 金币",
+        "<gray>数量  <white>{2}",
+        "",
+        "<green>▶ <yellow>点击购买"
+    ],
+    "market_order_buy_other_lore": [
+        "<gray>类型  <aqua>买单",
+        "<gray>创建者  <white>{0}",
+        "<gray>单价  <gold>{1} 金币",
+        "<gray>数量  <white>{2}",
+        "<gray>已交付  <white>{3} / {4}",
+        "",
+        "<green>▶ <yellow>手持匹配物品并点击出售"
+    ],
+    "market_order_sell_other_lore": [
+        "<gray>类型  <aqua>卖单",
+        "<gray>创建者  <white>{0}",
+        "<gray>单价  <gold>{1} 金币",
+        "<gray>数量  <white>{2}",
+        "",
+        "<green>▶ <yellow>点击购买"
+    ],
+    "market_claim_lore": [
+        "<green>▶ <yellow>点击领取"
+    ],
+    "market_claim_overflow_lore": [
+        "<gray>数量  <white>{0}",
+        "",
+        "<green>▶ <yellow>点击领取"
+    ],
+    "market_escrow_lore": [
+        "<green>▶ <yellow>点击退回待领取列表"
+    ],
+    "market_escrow_overflow_lore": [
+        "<gray>数量  <white>{0}",
+        "",
+        "<green>▶ <yellow>点击退回待领取列表"
+    ],
+    "market_price_item_lore": [
+        "<gray>收购单价  <gold>{0} 金币",
+        "<gray>每日预算  <white>{1} 金币",
+        "",
+        "<dark_gray>价格和需求可能变化"
+    ],
+    "market_price_notice_lore": [
+        "<dark_gray>价格和需求可能变化"
+    ]
 }
