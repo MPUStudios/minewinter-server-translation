@@ -1,5 +1,5 @@
 {
-    "scoreboard_title": "    <gradient:#54daf4:#34ebae>ᴍɪɴᴇᴡɪɴᴛᴇʀ</gradient>    ",
+    "scoreboard_title": "    <gradient:#54daf4:#34ebae>ᴍɪɴᴇᴡɪɴᴛᴇʀ</gradient>  ",
     "scoreboard_restart_title": "    <#eb3434>ꜱᴇʀᴠᴇʀ ᴄʟᴏꜱɪɴɢ: {0}    ",
     "scoreboard_player_header": " <#03fcb1><bold>- ᴘʟᴀʏᴇʀ</bold>",
     "scoreboard_coins": "    <#c5cdd9>金币: <#c2fc03>{0}",
@@ -7,7 +7,7 @@
     "scoreboard_server_header": " <#03fcb1><bold>- ѕᴇʀᴠᴇʀ</bold>",
     "scoreboard_channel": "    <#c5cdd9>频道: <#03fcb1>{0}",
     "scoreboard_online": "    <#c5cdd9>在线: <#c2fc03>{0}",
-    "scoreboard_ip": "        <#fcf803>ᴍɪɴᴇᴡɪɴᴛᴇʀ<white>.ɴᴇᴛ  ",
+    "scoreboard_ip": "      <#fcf803>ᴍɪɴᴇᴡɪɴᴛᴇʀ<white>.ɴᴇᴛ  ",
     "scoreboard_date": "            <#d9d9d9>{0}",
     "translations_update_started": "<#fcc603>正在下载并验证语言文件…",
     "translations_update_success": "<#03fcb1>语言文件已更新。",
