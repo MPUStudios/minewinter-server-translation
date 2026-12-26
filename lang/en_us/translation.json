@@ -145,7 +145,7 @@
     "command_unintentional_execution_prevention": "<#fcc603>To prevent unintentional execution, you need to execute this command again in <white>10s</white> to confirm.",
     "maintenance_enabled": "<#fcc603>Maintenance mode is on! All players have been removed from the server.",
     "maintenance_disabled": "<#fcc603>Maintenance mode is off.",
-    "server_restart_reminder": "<newline><#eb3434>This server is restarting.</#eb3434><newline><newline><#c5cdd9>You will be transferred to a hub server</#c5cdd9><newline><#c5cdd9>in <white>{0}</white> if one is available.<newline>",
+    "server_restart_reminder": "<newline><#eb3434>The server will restart in <white>{0}</white>.</#eb3434><newline><#c5cdd9>Your connection will close. Please reconnect shortly.</#c5cdd9><newline>",
     "server_restart_cancelled": "<newline><#fcc603>A server restart has been cancelled.</#fcc603><newline>",
     "server_restart_title": "<#eb3434>Server restarting in <white>{0}</white>.",
     "player_join_broadcast": "<dark_gray>[<#c2fc03>+<dark_gray>] <reset>{0} <gray>joined the server.",

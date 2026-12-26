@@ -145,7 +145,7 @@
     "command_unintentional_execution_prevention": "<#fcc603>为防止误操作，你需要在 <white>10 秒</white>内再次执行此命令以确认。",
     "maintenance_enabled": "<#fcc603>维护模式已开启！所有玩家已被移出服务器。",
     "maintenance_disabled": "<#fcc603>维护模式已关闭。",
-    "server_restart_reminder": "<newline><#eb3434>此服务器正在重启。</#eb3434><newline><newline><#c5cdd9>如果有可用的 Hub 服务器，</#c5cdd9><newline><#c5cdd9>你将在 <white>{0}</white> 后被转移过去。<newline>",
+    "server_restart_reminder": "<newline><#eb3434>服务器将在 <white>{0}</white> 后重启。</#eb3434><newline><#c5cdd9>届时连接将断开，请稍后重新连接。</#c5cdd9><newline>",
     "server_restart_cancelled": "<newline><#fcc603>服务器重启已取消。</#fcc603><newline>",
     "server_restart_title": "<#eb3434>服务器将在 <white>{0}</white> 后重启。",
     "player_join_broadcast": "<dark_gray>[<#c2fc03>+<dark_gray>] <reset>{0} <gray>加入了服务器。",
