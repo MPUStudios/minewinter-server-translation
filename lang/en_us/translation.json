@@ -1,6 +1,6 @@
 {
     "scoreboard_title": "    <gradient:#54daf4:#34ebae>ᴍɪɴᴇᴡɪɴᴛᴇʀ</gradient>  ",
-    "scoreboard_restart_title": "    <#eb3434>ꜱᴇʀᴠᴇʀ ᴄʟᴏꜱɪɴɢ: {0}    ",
+    "scoreboard_restart_title": "    <#eb3434>ꜱᴇʀᴠᴇʀ ᴄʟᴏꜱɪɴɢ: <white>{0}    ",
     "scoreboard_player_header": " <#03fcb1><bold>- ᴘʟᴀʏᴇʀ</bold>",
     "scoreboard_coins": "    <#c5cdd9>Coins: <#c2fc03>{0}",
     "scoreboard_sparks": "    <#c5cdd9>Sparks: <#fcc603>{0}",
