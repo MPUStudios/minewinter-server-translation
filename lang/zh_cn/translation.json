@@ -1,4 +1,8 @@
 {
+    "translations_update_started": "<#fcf803>正在下载并验证语言文件…",
+    "translations_update_success": "<#03fcb1>语言文件已更新。",
+    "translations_update_failed": "<red>语言更新失败，请查看服务器日志。",
+    "translations_update_busy": "<yellow>语言更新已经在进行中。",
     "global_filter_all": "<#03fcb1>全局聊天不过滤。",
     "global_filter_staff": "<#03fcb1>全局聊天仅显示管理员消息。",
     "global_filter_friends": "<#03fcb1>全局聊天仅显示好友消息。",

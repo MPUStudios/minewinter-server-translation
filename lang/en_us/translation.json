@@ -1,4 +1,8 @@
 {
+    "translations_update_started": "<#fcf803>Downloading and validating translations…",
+    "translations_update_success": "<#03fcb1>Translations updated.",
+    "translations_update_failed": "<red>Translation update failed; see server log.",
+    "translations_update_busy": "<yellow>A translation update is already running.",
     "global_filter_all": "<#03fcb1>Global chat shows everyone.",
     "global_filter_staff": "<#03fcb1>Global chat shows administrators only.",
     "global_filter_friends": "<#03fcb1>Global chat shows friends only.",
