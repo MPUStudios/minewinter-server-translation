@@ -1,4 +1,7 @@
 {
+    "scoreboard_title": "    <gradient:#54daf4:#34ebae>ᴍɪɴᴇᴡɪɴᴛᴇʀ</gradient>    ",
+    "scoreboard_restart_title": "    <#eb3434>ꜱᴇʀᴠᴇʀ ᴄʟᴏꜱɪɴɢ: {0}    ",
+    "scoreboard_lines": [" ", " <#03fcb1><bold>- ᴘʟᴀʏᴇʀ</bold>", "    <#c5cdd9>Coins: <#c2fc03>{0}", "    <#c5cdd9>Sparks: <#fcc603>{1}", " ", " <#03fcb1><bold>- ѕᴇʀᴠᴇʀ</bold>", "    <#c5cdd9>Channel: <#03fcb1>{2}", "    <#c5cdd9>Online: <#c2fc03>{3}", " ", "        <#fcf803>ᴍɪɴᴇᴡɪɴᴛᴇʀ<white>.ɴᴇᴛ  ", "            <#d9d9d9>{4}"],
     "translations_update_started": "<#fcc603>Downloading and validating translations…",
     "translations_update_success": "<#03fcb1>Translations updated.",
     "translations_update_failed": "<#eb3434>Translation update failed; see server log.",
