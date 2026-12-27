@@ -73,66 +73,66 @@
     "spark_shop_lore": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_global": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Pricing: <white>Increases with global purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_player": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Pricing: <white>Increases with your purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_stock": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_stock_global": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset><#c5cdd9>Pricing: <white>Increases with global purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_stock_player": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset><#c5cdd9>Pricing: <white>Increases with your purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_spawner": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_spawner_global": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Pricing: <white>Increases with global purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_spawner_player": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Pricing: <white>Increases with your purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_spawner_stock": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_spawner_stock_global": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
@@ -140,7 +140,7 @@
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset><#c5cdd9>Pricing: <white>Increases with global purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_lore_spawner_stock_player": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
@@ -148,7 +148,7 @@
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset><#c5cdd9>Pricing: <white>Increases with your purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price."
+        "<reset><#03fcb1>Click to check the current price"
     ],
     "spark_shop_title": "Spark shop",
     "currency_received_coins": "<#c2fc03><#fff308>+{0}<#c2fc03> coins",
