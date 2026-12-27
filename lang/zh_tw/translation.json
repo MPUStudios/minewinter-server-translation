@@ -1,5 +1,5 @@
 {
-    "governance_reload_failed": "配置過載失敗，請檢查伺服器日誌。",
+    "governance_reload_failed": "設定重新載入失敗，請檢查伺服器日誌。",
     "market_trade_bought": "市場購買已成交，金額 <#fff308>{0} 金幣<#c5cdd9>。使用 /marketclaim 領取。",
     "market_trade_sold": "市場出售已成交，金額 <#fff308>{0} 金幣<#c5cdd9>。",
     "stats_offline_date": "<#c5cdd9>最近離線：{0}",
@@ -27,7 +27,7 @@
     "guide_market": "使用 /sell、/orders 和 /ah 交易。使用 /sparkshop 開啟火花商店。",
     "guide_help": "使用 /help 隨時檢視引導。使用 /report 聯絡管理團隊。",
     "cosmetic_updated": "外觀設定已更新。",
-    "hat_invalid": "請在主手持有一個物品，並先取下繫結詛咒頭盔。",
+    "hat_invalid": "請在主手持有一個物品，並先取下綁定詛咒頭盔。",
     "leaderboard_entry": "<#fcc603>{0}. <#c5cdd9>{1}<#c5cdd9> · <#c2fc03>{2}",
     "leaderboard_title": "<#c5cdd9>排行榜 · {0} · 第 {1} 頁",
     "stats_trades": "市場成交額",
