@@ -633,5 +633,7 @@
     "stats_dialog_intro": "<#c5cdd9>正在查看 {0}<#c5cdd9> 的统计。财富仅统计金币余额。",
     "leaderboard_dialog_title": "排行榜",
     "leaderboard_dialog_intro": "<#c5cdd9>{0} <#c5cdd9>· 第 <#fcc603>{1} <#c5cdd9>页",
-    "leaderboard_empty": "<#c5cdd9>这一页暂无记录。"
+    "leaderboard_empty": "<#c5cdd9>这一页暂无记录。",
+    "social_block_add": "屏蔽玩家",
+    "social_follow_add": "关注玩家"
 }

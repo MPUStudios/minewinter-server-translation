@@ -633,5 +633,7 @@
     "stats_dialog_intro": "<#c5cdd9>Statistics for {0}<#c5cdd9>. Wealth reflects coins only.",
     "leaderboard_dialog_title": "Leaderboards",
     "leaderboard_dialog_intro": "<#c5cdd9>{0} <#c5cdd9>· Page <#fcc603>{1}",
-    "leaderboard_empty": "<#c5cdd9>No entries on this page."
+    "leaderboard_empty": "<#c5cdd9>No entries on this page.",
+    "social_block_add": "Block a player",
+    "social_follow_add": "Follow a player"
 }
