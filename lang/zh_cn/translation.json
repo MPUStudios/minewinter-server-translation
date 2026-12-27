@@ -71,7 +71,83 @@
     "spark_shop_unavailable": "<#eb3434>商品不可用或购买失败，请检查余额和价格。",
     "spark_shop_empty": "暂无在售商品",
     "spark_shop_lore": [
-        "<reset><#c5cdd9>基础价格：<#fcc603><#f03d11>{0} 火花<#fcc603>",
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_global": [
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset><#c5cdd9>定价：<white>随全服购买次数增加",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_player": [
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset><#c5cdd9>定价：<white>随你的购买次数增加",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_stock": [
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset><#c5cdd9>全服库存：<#03fcb1>每 {3} 天 {2} 个",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_stock_global": [
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset><#c5cdd9>全服库存：<#03fcb1>每 {3} 天 {2} 个",
+        "<reset><#c5cdd9>定价：<white>随全服购买次数增加",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_stock_player": [
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset><#c5cdd9>全服库存：<#03fcb1>每 {3} 天 {2} 个",
+        "<reset><#c5cdd9>定价：<white>随你的购买次数增加",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_spawner": [
+        "<reset><#c5cdd9>生物：<#03fcb1>{1}",
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_spawner_global": [
+        "<reset><#c5cdd9>生物：<#03fcb1>{1}",
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset><#c5cdd9>定价：<white>随全服购买次数增加",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_spawner_player": [
+        "<reset><#c5cdd9>生物：<#03fcb1>{1}",
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset><#c5cdd9>定价：<white>随你的购买次数增加",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_spawner_stock": [
+        "<reset><#c5cdd9>生物：<#03fcb1>{1}",
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset><#c5cdd9>全服库存：<#03fcb1>每 {3} 天 {2} 个",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_spawner_stock_global": [
+        "<reset><#c5cdd9>生物：<#03fcb1>{1}",
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset><#c5cdd9>全服库存：<#03fcb1>每 {3} 天 {2} 个",
+        "<reset><#c5cdd9>定价：<white>随全服购买次数增加",
+        "<reset>",
+        "<reset><#03fcb1>点击查看当前价格。"
+    ],
+    "spark_shop_lore_spawner_stock_player": [
+        "<reset><#c5cdd9>生物：<#03fcb1>{1}",
+        "<reset><#c5cdd9>基础价格：<#f03d11>{0} 火花",
+        "<reset><#c5cdd9>全服库存：<#03fcb1>每 {3} 天 {2} 个",
+        "<reset><#c5cdd9>定价：<white>随你的购买次数增加",
+        "<reset>",
         "<reset><#03fcb1>点击查看当前价格。"
     ],
     "spark_shop_title": "火花商店",
