@@ -639,5 +639,6 @@
     "kill_dialog_title": "确认死亡",
     "kill_dialog_warning": "<#eb3434>确定要结束自己的生命吗？<#c5cdd9>你的物品可能会按照服务器规则掉落。",
     "kill_dialog_confirm": "确认",
-    "kill_dialog_cancel": "取消"
+    "kill_dialog_cancel": "取消",
+    "chat_records_line_global": "<#c5cdd9>[{0}] <#fcc603>[{1}] <#c5cdd9>→ {2}"
 }

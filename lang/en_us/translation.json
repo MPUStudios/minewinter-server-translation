@@ -639,5 +639,6 @@
     "kill_dialog_title": "Confirm death",
     "kill_dialog_warning": "<#eb3434>Are you sure you want to die? <#c5cdd9>Your items may drop according to the server rules.",
     "kill_dialog_confirm": "Confirm",
-    "kill_dialog_cancel": "Cancel"
+    "kill_dialog_cancel": "Cancel",
+    "chat_records_line_global": "<#c5cdd9>[{0}] <#fcc603>[{1}] <#c5cdd9>→ {2}"
 }
