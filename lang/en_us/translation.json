@@ -71,8 +71,8 @@
     "spark_shop_unavailable": "<#eb3434>Product unavailable or purchase failed. Check your balance and price.",
     "spark_shop_empty": "No products available",
     "spark_shop_lore": [
-        "<white>Base price: <#fcc603>{0} sparks",
-        "<white>Select to see the current price"
+        "<#c5cdd9>Base price: <#fcc603>{0} Sparks",
+        "<#c5cdd9>Click to check the current price."
     ],
     "spark_shop_title": "Spark shop",
     "currency_received_coins": "<#c2fc03>+{0} coins",
@@ -653,5 +653,13 @@
     "inspect_exempt": "<#eb3434>You cannot inspect this player.",
     "kick_prohibited_mod": "<#eb3434>Prohibited mod detected: <#fcc603>{0}<#eb3434>. Remove it before reconnecting.",
     "kick_prohibited_brand": "<#eb3434>Prohibited client brand detected: <#fcc603>{0}<#eb3434>. Remove it before reconnecting.",
-    "kick_prohibited_channel": "<#eb3434>Prohibited client channel detected: <#fcc603>{0}<#eb3434>. Remove the associated mod before reconnecting."
+    "kick_prohibited_channel": "<#eb3434>Prohibited client channel detected: <#fcc603>{0}<#eb3434>. Remove the associated mod before reconnecting.",
+    "dialog_general_button_next_page": "Next",
+    "dialog_general_button_previous_page": "Previous",
+    "dialog_general_button_next_step": "Next",
+    "dialog_general_button_previous_step": "Previous",
+    "spark_shop_spawner_type": "<#c5cdd9>Mob: <#03fcb1>",
+    "spark_shop_stock": "<#c5cdd9>Global stock: <#03fcb1>{0} <#c5cdd9>per <#03fcb1>{1} <#c5cdd9>days",
+    "spark_shop_increment_global": "<#c5cdd9>Price increases with global purchases.",
+    "spark_shop_increment_player": "<#c5cdd9>Price increases with your purchases."
 }

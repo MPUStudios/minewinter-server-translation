@@ -71,8 +71,8 @@
     "spark_shop_unavailable": "<#eb3434>商品不可用或购买失败，请检查余额和价格。",
     "spark_shop_empty": "暂无在售商品",
     "spark_shop_lore": [
-        "<white>基础价格：<#fcc603>{0} 火花",
-        "<white>点击查看当前价格"
+        "<#c5cdd9>基础价格：<#fcc603>{0} 火花",
+        "<#c5cdd9>点击查看当前价格。"
     ],
     "spark_shop_title": "火花商店",
     "currency_received_coins": "<#c2fc03>+{0} 金币",
@@ -653,5 +653,13 @@
     "inspect_exempt": "<#eb3434>你无法查看该玩家的物品。",
     "kick_prohibited_mod": "<#eb3434>检测到违规模组：<#fcc603>{0}<#eb3434>。请移除后重新连接。",
     "kick_prohibited_brand": "<#eb3434>检测到违规客户端品牌：<#fcc603>{0}<#eb3434>。请移除后重新连接。",
-    "kick_prohibited_channel": "<#eb3434>检测到违规客户端频道：<#fcc603>{0}<#eb3434>。请移除相关模组后重新连接。"
+    "kick_prohibited_channel": "<#eb3434>检测到违规客户端频道：<#fcc603>{0}<#eb3434>。请移除相关模组后重新连接。",
+    "dialog_general_button_next_page": "下一页",
+    "dialog_general_button_previous_page": "上一页",
+    "dialog_general_button_next_step": "下一步",
+    "dialog_general_button_previous_step": "上一步",
+    "spark_shop_spawner_type": "<#c5cdd9>生物：<#03fcb1>",
+    "spark_shop_stock": "<#c5cdd9>全服库存：每 <#03fcb1>{1} <#c5cdd9>天 <#03fcb1>{0} <#c5cdd9>个",
+    "spark_shop_increment_global": "<#c5cdd9>价格会随全服购买次数增加。",
+    "spark_shop_increment_player": "<#c5cdd9>价格会随你的购买次数增加。"
 }
