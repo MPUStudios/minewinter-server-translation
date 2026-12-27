@@ -71,8 +71,8 @@
     "spark_shop_unavailable": "<#eb3434>商品不可用或购买失败，请检查余额和价格。",
     "spark_shop_empty": "暂无在售商品",
     "spark_shop_lore": [
-        "<#c5cdd9>基础价格：<#fcc603>{0} 火花",
-        "<#c5cdd9>点击查看当前价格。"
+        "<reset><#c5cdd9>基础价格：<#fcc603>{0} 火花",
+        "<reset><#fcc603>点击查看当前价格。"
     ],
     "spark_shop_title": "火花商店",
     "currency_received_coins": "<#c2fc03>+{0} 金币",
@@ -412,11 +412,11 @@
     "market_order_item_mismatch": "<#eb3434>请手持与此订单完全匹配的物品。",
     "market_order_sold": "<#c2fc03>出售成功，获得 {0} 金币。",
     "market_sync_required": "<#eb3434>市场托管需要同步玩家存档，请联系管理员。",
-    "market_auction_total_lore": "<#c5cdd9>总价  <#fcc603>{0} 金币",
-    "market_order_unit_lore": "<#c5cdd9>单价  <#fcc603>{0} 金币",
-    "market_order_delivered_lore": "<#c5cdd9>已交付  <white>{0} / {1}",
-    "market_creator_lore": "<#c5cdd9>创建者  <white>{0}",
-    "market_listing_quantity_lore": "<#c5cdd9>数量  <white>{0}",
+    "market_auction_total_lore": "<reset><#c5cdd9>总价：<#fcc603>{0} 金币",
+    "market_order_unit_lore": "<reset><#c5cdd9>单价：<#fcc603>{0} 金币",
+    "market_order_delivered_lore": "<reset><#c5cdd9>已交付：<white>{0} / {1}",
+    "market_creator_lore": "<reset><#c5cdd9>创建者：<white>{0}",
+    "market_listing_quantity_lore": "<reset><#c5cdd9>数量：<white>{0}",
     "market_auction_price": "<#fcc603>总价 {0} 金币<#c5cdd9> <#c5cdd9>· 数量 {1}",
     "market_auction_cancel_click": "<#c2fc03>▶ <#fcc603>点击撤销挂单",
     "market_auction_buy_click": "<#c2fc03>▶ <#fcc603>点击购买",
@@ -453,77 +453,77 @@
     "market_worth_best_ask": "<#c5cdd9>最低玩家报价：<#fcc603>{0}<#c5cdd9> 金币购买 {1} 个。查询时间：{2}。",
     "market_worth_no_ask": "<#c5cdd9>没有找到匹配的有效玩家出售报价。",
     "market_auction_own_lore": [
-        "<#c5cdd9>创建者  <white>{0}",
-        "<#c5cdd9>总价  <#fcc603>{1} 金币",
-        "<#c5cdd9>数量  <white>{2}",
-        "",
-        "<#c2fc03>▶ <#fcc603>点击撤销挂单"
+        "<reset><#c5cdd9>创建者：<white>{0}",
+        "<reset><#c5cdd9>总价：<#fcc603>{1} 金币",
+        "<reset><#c5cdd9>数量：<white>{2}",
+        "<reset>",
+        "<reset><#fcc603>点击撤销挂单"
     ],
     "market_order_buy_own_lore": [
-        "<#c5cdd9>类型  <#03fcb1>买单",
-        "<#c5cdd9>创建者  <white>{0}",
-        "<#c5cdd9>单价  <#fcc603>{1} 金币",
-        "<#c5cdd9>数量  <white>{2}",
-        "<#c5cdd9>已交付  <white>{3} / {4}",
-        "",
-        "<#c2fc03>▶ <#fcc603>点击撤销订单"
+        "<reset><#c5cdd9>类型：<#03fcb1>买单",
+        "<reset><#c5cdd9>创建者：<white>{0}",
+        "<reset><#c5cdd9>单价：<#fcc603>{1} 金币",
+        "<reset><#c5cdd9>数量：<white>{2}",
+        "<reset><#c5cdd9>已交付：<white>{3} / {4}",
+        "<reset>",
+        "<reset><#fcc603>点击撤销订单"
     ],
     "market_order_sell_own_lore": [
-        "<#c5cdd9>类型  <#03fcb1>卖单",
-        "<#c5cdd9>创建者  <white>{0}",
-        "<#c5cdd9>单价  <#fcc603>{1} 金币",
-        "<#c5cdd9>数量  <white>{2}",
-        "",
-        "<#c2fc03>▶ <#fcc603>点击撤销订单"
+        "<reset><#c5cdd9>类型：<#03fcb1>卖单",
+        "<reset><#c5cdd9>创建者：<white>{0}",
+        "<reset><#c5cdd9>单价：<#fcc603>{1} 金币",
+        "<reset><#c5cdd9>数量：<white>{2}",
+        "<reset>",
+        "<reset><#fcc603>点击撤销订单"
     ],
     "market_auction_other_lore": [
-        "<#c5cdd9>创建者  <white>{0}",
-        "<#c5cdd9>总价  <#fcc603>{1} 金币",
-        "<#c5cdd9>数量  <white>{2}",
-        "",
-        "<#c2fc03>▶ <#fcc603>点击购买"
+        "<reset><#c5cdd9>创建者：<white>{0}",
+        "<reset><#c5cdd9>总价：<#fcc603>{1} 金币",
+        "<reset><#c5cdd9>数量：<white>{2}",
+        "<reset>",
+        "<reset><#fcc603>点击购买"
     ],
     "market_order_buy_other_lore": [
-        "<#c5cdd9>类型  <#03fcb1>买单",
-        "<#c5cdd9>创建者  <white>{0}",
-        "<#c5cdd9>单价  <#fcc603>{1} 金币",
-        "<#c5cdd9>数量  <white>{2}",
-        "<#c5cdd9>已交付  <white>{3} / {4}",
-        "",
-        "<#c2fc03>▶ <#fcc603>手持匹配物品并点击出售"
+        "<reset><#c5cdd9>类型：<#03fcb1>买单",
+        "<reset><#c5cdd9>创建者：<white>{0}",
+        "<reset><#c5cdd9>单价：<#fcc603>{1} 金币",
+        "<reset><#c5cdd9>数量：<white>{2}",
+        "<reset><#c5cdd9>已交付：<white>{3} / {4}",
+        "<reset>",
+        "<reset><#fcc603>手持匹配物品并点击出售"
     ],
     "market_order_sell_other_lore": [
-        "<#c5cdd9>类型  <#03fcb1>卖单",
-        "<#c5cdd9>创建者  <white>{0}",
-        "<#c5cdd9>单价  <#fcc603>{1} 金币",
-        "<#c5cdd9>数量  <white>{2}",
-        "",
-        "<#c2fc03>▶ <#fcc603>点击购买"
+        "<reset><#c5cdd9>类型：<#03fcb1>卖单",
+        "<reset><#c5cdd9>创建者：<white>{0}",
+        "<reset><#c5cdd9>单价：<#fcc603>{1} 金币",
+        "<reset><#c5cdd9>数量：<white>{2}",
+        "<reset>",
+        "<reset><#fcc603>点击购买"
     ],
     "market_claim_lore": [
-        "<#c2fc03>▶ <#fcc603>点击领取"
+        "<reset><#fcc603>点击领取"
     ],
     "market_claim_overflow_lore": [
-        "<#c5cdd9>数量  <white>{0}",
-        "",
-        "<#c2fc03>▶ <#fcc603>点击领取"
+        "<reset><#c5cdd9>数量：<white>{0}",
+        "<reset>",
+        "<reset><#fcc603>点击领取"
     ],
     "market_escrow_lore": [
-        "<#c2fc03>▶ <#fcc603>点击退回待领取列表"
+        "<reset><#fcc603>点击退回待领取列表"
     ],
     "market_escrow_overflow_lore": [
-        "<#c5cdd9>数量  <white>{0}",
-        "",
-        "<#c2fc03>▶ <#fcc603>点击退回待领取列表"
+        "<reset><#c5cdd9>数量：<white>{0}",
+        "<reset>",
+        "<reset><#fcc603>点击退回待领取列表"
     ],
     "market_price_item_lore": [
-        "<#c5cdd9>收购单价  <#fcc603>{0} 金币",
-        "<#c5cdd9>每日预算  <white>{1} 金币",
-        "",
-        "<#c5cdd9>价格和需求可能变化"
+        "<reset><#c5cdd9>收购单价：<#fcc603>{0} 金币",
+        "<reset><#c5cdd9>每日预算：<white>{1} 金币",
+        "<reset>",
+        "<reset><#c5cdd9>提示：<white>价格和需求可能变化"
     ],
     "market_price_notice_lore": [
-        "<#c5cdd9>价格和需求可能变化"
+        "<reset><#c5cdd9>提示：<white>价格和需求可能变化"
     ],
     "home_title": "家园",
     "home_slots": "<#c5cdd9>家园数量：<#c2fc03>{0}<#c5cdd9> / {1}",
@@ -587,10 +587,10 @@
     "market_browse_price_low": "价格从低到高",
     "market_browse_price_high": "价格从高到低",
     "market_browse_lore": [
-        "<#c5cdd9>创建者：{0}<#c5cdd9>",
-        "<#c5cdd9>单价：{1}",
-        "<#c5cdd9>数量：{2}",
-        "<#c5cdd9>类型：{3}"
+        "<reset><#c5cdd9>创建者：{0}<#c5cdd9>",
+        "<reset><#c5cdd9>单价：<white>{1}",
+        "<reset><#c5cdd9>数量：<white>{2}",
+        "<reset><#c5cdd9>类型：<white>{3}"
     ],
     "market_browse_quantity_sort": "数量从高到低",
     "market_listing_expiring": "<#fcc603>市场挂单 {0} 将在一小时内到期。",
@@ -603,12 +603,12 @@
     "market_activity_trades": "我的成交",
     "market_activity_claim": "领取物品",
     "market_activity_lore": [
-        "<#c5cdd9>编号：{0}",
-        "<#c5cdd9>类型：<#03fcb1>{1}",
-        "<#c5cdd9>状态：<#fcc603>{2}",
-        "<#c5cdd9>数量：<#c2fc03>{3}",
-        "<#c5cdd9>价格：<#c2fc03>{4}",
-        "<#c5cdd9>创建时间：{5}"
+        "<reset><#c5cdd9>编号：<white>{0}",
+        "<reset><#c5cdd9>类型：<#03fcb1>{1}",
+        "<reset><#c5cdd9>状态：<#fcc603>{2}",
+        "<reset><#c5cdd9>数量：<#c2fc03>{3}",
+        "<reset><#c5cdd9>价格：<#c2fc03>{4}",
+        "<reset><#c5cdd9>创建时间：<white>{5}"
     ],
     "social_manage_player": "{0}",
     "social_block_title": "屏蔽名单",
@@ -658,8 +658,8 @@
     "dialog_general_button_previous_page": "上一页",
     "dialog_general_button_next_step": "下一步",
     "dialog_general_button_previous_step": "上一步",
-    "spark_shop_spawner_type": "<#c5cdd9>生物：<#03fcb1>",
-    "spark_shop_stock": "<#c5cdd9>全服库存：每 <#03fcb1>{1} <#c5cdd9>天 <#03fcb1>{0} <#c5cdd9>个",
-    "spark_shop_increment_global": "<#c5cdd9>价格会随全服购买次数增加。",
-    "spark_shop_increment_player": "<#c5cdd9>价格会随你的购买次数增加。"
+    "spark_shop_spawner_type": "<reset><#c5cdd9>生物：<#03fcb1>",
+    "spark_shop_stock": "<reset><#c5cdd9>全服库存：<#03fcb1>每 {1} 天 {0} 个",
+    "spark_shop_increment_global": "<reset><#c5cdd9>定价：<white>随全服购买次数增加",
+    "spark_shop_increment_player": "<reset><#c5cdd9>定价：<white>随你的购买次数增加"
 }
