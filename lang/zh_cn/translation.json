@@ -477,5 +477,13 @@
     "home_deleted": "<#c2fc03>家园已删除。",
     "home_locked": "<#eb3434>该家园需要更高的槽位权限。",
     "home_other_server": "<#fcc603>该家园位于服务器 {0}，请先加入该服务器。",
-    "home_world_unavailable": "<#eb3434>世界 {0} 当前不可用。"
+    "home_world_unavailable": "<#eb3434>世界 {0} 当前不可用。",
+    "bounty_error": "<#eb3434>无法处理赏金或奖励，请稍后重试。",
+    "bounty_total": "<#c5cdd9>{0}<#c5cdd9> 的赏金：<#c2fc03>{1} 金币",
+    "bounty_invalid": "<#eb3434>请选择其他玩家并输入正整数金币数量。",
+    "bounty_submitted": "<#fcc603>已提交对 {0}<#fcc603> 的 {1} 金币赏金。",
+    "bounty_funded": "<#c2fc03>你的 {0} 金币赏金已生效。",
+    "bounty_insufficient": "<#eb3434>你的 {0} 金币赏金因余额不足未生效。",
+    "spark_purchase_queued": "<#c2fc03>火花购买发放已进入队列。",
+    "spark_purchase_invalid": "<#eb3434>请输入正整数数量和有效的渠道及订单号。"
 }

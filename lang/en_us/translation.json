@@ -477,5 +477,13 @@
     "home_deleted": "<#c2fc03>Home deleted.",
     "home_locked": "<#eb3434>This home requires a higher slot permission.",
     "home_other_server": "<#fcc603>This home is on server {0}. Join that server to teleport.",
-    "home_world_unavailable": "<#eb3434>World {0} is unavailable."
+    "home_world_unavailable": "<#eb3434>World {0} is unavailable.",
+    "bounty_error": "<#eb3434>Unable to process the bounty or reward.",
+    "bounty_total": "<#c5cdd9>Bounty on {0}<#c5cdd9>: <#c2fc03>{1} coins",
+    "bounty_invalid": "<#eb3434>Enter a positive coin amount and choose another player.",
+    "bounty_submitted": "<#fcc603>Bounty of {1} coins on {0}<#fcc603> submitted for processing.",
+    "bounty_funded": "<#c2fc03>Your bounty of {0} coins is now active.",
+    "bounty_insufficient": "<#eb3434>Your bounty of {0} coins could not be funded.",
+    "spark_purchase_queued": "<#c2fc03>Spark purchase queued.",
+    "spark_purchase_invalid": "<#eb3434>Enter a positive amount and valid provider and order ID."
 }
