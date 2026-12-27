@@ -651,5 +651,7 @@
     "inspect_ender_title": "{0} 的末影箱 · 快照",
     "inspect_offline": "<#eb3434>该玩家当前不在线。",
     "inspect_exempt": "<#eb3434>你无法查看该玩家的物品。",
-    "kick_prohibited_mod": "<#eb3434>检测到违规客户端模组，请移除后重新连接。"
+    "kick_prohibited_mod": "<#eb3434>检测到违规模组：<#fcc603>{0}<#eb3434>。请移除后重新连接。",
+    "kick_prohibited_brand": "<#eb3434>检测到违规客户端品牌：<#fcc603>{0}<#eb3434>。请移除后重新连接。",
+    "kick_prohibited_channel": "<#eb3434>检测到违规客户端频道：<#fcc603>{0}<#eb3434>。请移除相关模组后重新连接。"
 }

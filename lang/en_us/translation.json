@@ -651,5 +651,7 @@
     "inspect_ender_title": "{0} ender chest · snapshot",
     "inspect_offline": "<#eb3434>This player is offline.",
     "inspect_exempt": "<#eb3434>You cannot inspect this player.",
-    "kick_prohibited_mod": "<#eb3434>A prohibited client modification was detected. Remove it before reconnecting."
+    "kick_prohibited_mod": "<#eb3434>Prohibited mod detected: <#fcc603>{0}<#eb3434>. Remove it before reconnecting.",
+    "kick_prohibited_brand": "<#eb3434>Prohibited client brand detected: <#fcc603>{0}<#eb3434>. Remove it before reconnecting.",
+    "kick_prohibited_channel": "<#eb3434>Prohibited client channel detected: <#fcc603>{0}<#eb3434>. Remove the associated mod before reconnecting."
 }
