@@ -1,0 +1,12 @@
+{
+    "locale": "zh_tw",
+    "display_name": "繁體中文（中國臺灣）",
+    "aliases": [
+        "zh_TW",
+        "Chinese Traditional Taiwan",
+        "繁體中文",
+        "zh_hant",
+        "中文繁體"
+    ],
+    "priority": 4
+}
