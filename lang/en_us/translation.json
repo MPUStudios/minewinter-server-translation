@@ -459,6 +459,7 @@
     "home_update_position": "Update location",
     "home_delete": "Delete home",
     "home_location": "<#c5cdd9>Server: <#03fcb1>{0} <#c5cdd9>· World: <#03fcb1>{1} <#c5cdd9>· {2}, {3}, {4}",
+    "home_location_world": "<#c5cdd9>World: <#03fcb1>{0} <#c5cdd9>· {1}, {2}, {3}",
     "home_name": "Home name",
     "home_save": "Save",
     "home_invalid_name": "<#eb3434>Use 1–24 letters, numbers, underscores, hyphens or single spaces between words.",

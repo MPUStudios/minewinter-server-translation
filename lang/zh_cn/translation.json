@@ -459,6 +459,7 @@
     "home_update_position": "更新位置",
     "home_delete": "删除家园",
     "home_location": "<#c5cdd9>服务器：<#03fcb1>{0} <#c5cdd9>· 世界：<#03fcb1>{1} <#c5cdd9>· {2}, {3}, {4}",
+    "home_location_world": "<#c5cdd9>世界：<#03fcb1>{0} <#c5cdd9>· {1}, {2}, {3}",
     "home_name": "家园名称",
     "home_save": "保存",
     "home_invalid_name": "<#eb3434>名称须为 1–24 个字母、数字、下划线、连字符或词间单个空格。",
