@@ -69,70 +69,122 @@
     "spark_shop_buy": "Buy",
     "spark_shop_confirm": "Buy this product for <#f03d11>{0} sparks<#c5cdd9>?",
     "spark_shop_unavailable": "<#eb3434>Product unavailable or purchase failed. Check your balance and price.",
+    "spark_shop_lore_stock_sold_out": [
+        "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
+        "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
+        "<reset>",
+        "<reset><#eb3434>Out of stock"
+    ],
+    "spark_shop_lore_stock_global_sold_out": [
+        "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
+        "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
+        "<reset><#c5cdd9>Pricing: <white>Increases with global purchases",
+        "<reset>",
+        "<reset><#eb3434>Out of stock"
+    ],
+    "spark_shop_lore_stock_player_sold_out": [
+        "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
+        "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
+        "<reset><#c5cdd9>Pricing: <white>Increases with your purchases",
+        "<reset>",
+        "<reset><#eb3434>Out of stock"
+    ],
+    "spark_shop_lore_spawner_stock_sold_out": [
+        "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
+        "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
+        "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
+        "<reset>",
+        "<reset><#eb3434>Out of stock"
+    ],
+    "spark_shop_lore_spawner_stock_global_sold_out": [
+        "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
+        "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
+        "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
+        "<reset><#c5cdd9>Pricing: <white>Increases with global purchases",
+        "<reset>",
+        "<reset><#eb3434>Out of stock"
+    ],
+    "spark_shop_lore_spawner_stock_player_sold_out": [
+        "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
+        "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
+        "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
+        "<reset><#c5cdd9>Pricing: <white>Increases with your purchases",
+        "<reset>",
+        "<reset><#eb3434>Out of stock"
+    ],
+    "spark_shop_out_of_stock": "<#eb3434>This item is out of stock.",
+    "spark_shop_insufficient": "<#eb3434>Not enough Sparks. You need <#f03d11>{0} Sparks<#eb3434>.",
+    "spark_shop_price_changed": "<#fcc603>The price changed. Please check the current price and try again.",
+    "spark_shop_already_owned": "<#fcc603>You already own this track.",
+    "spark_shop_processing": "<#fcc603>Your purchase is still processing. Check your balance and /marketclaim before trying again.",
+    "spark_shop_delivered": "<#c2fc03>Purchase complete. The item was added to your inventory.",
+    "spark_shop_claim_fallback": "<#fcc603>Your purchase is ready in /marketclaim; it could not be delivered automatically.",
+    "spark_shop_claim_pending": "<#fcc603>Delivery status is being checked. Please check /marketclaim later or contact staff.",
+    "spark_shop_music_purchased": "<#c2fc03>Purchase complete. The music track has been unlocked.",
     "spark_shop_empty": "No products available",
     "spark_shop_lore": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_global": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Pricing: <white>Increases with global purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_player": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Pricing: <white>Increases with your purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_stock": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_stock_global": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset><#c5cdd9>Pricing: <white>Increases with global purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_stock_player": [
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset><#c5cdd9>Pricing: <white>Increases with your purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_spawner": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_spawner_global": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Pricing: <white>Increases with global purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_spawner_player": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Pricing: <white>Increases with your purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_spawner_stock": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
         "<reset><#c5cdd9>Base price: <#f03d11>{0} Sparks",
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_spawner_stock_global": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
@@ -140,7 +192,7 @@
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset><#c5cdd9>Pricing: <white>Increases with global purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_lore_spawner_stock_player": [
         "<reset><#c5cdd9>Mob: <#03fcb1>{1}",
@@ -148,7 +200,7 @@
         "<reset><#c5cdd9>Global stock: <#03fcb1>{2} per {3} days",
         "<reset><#c5cdd9>Pricing: <white>Increases with your purchases",
         "<reset>",
-        "<reset><#03fcb1>Click to check the current price"
+        "<reset><#03fcb1>Click to purchase"
     ],
     "spark_shop_title": "Spark shop",
     "currency_received_coins": "<#c2fc03><#fff308>+{0}<#c2fc03> coins",
