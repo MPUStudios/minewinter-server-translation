@@ -640,5 +640,16 @@
     "kill_dialog_warning": "<#eb3434>Are you sure you want to die? <#c5cdd9>Your items may drop according to the server rules.",
     "kill_dialog_confirm": "Confirm",
     "kill_dialog_cancel": "Cancel",
-    "chat_records_line_global": "<#c5cdd9>[{0}] <#fcc603>[{1}] <#c5cdd9>→ {2}"
+    "chat_records_line_global": "<#c5cdd9>[{0}] <#fcc603>[{1}] <#c5cdd9>→ {2}",
+    "language_change_failed": "<#eb3434>Could not change your language. Please try again.",
+    "settings_global_filter": "Global chat filter",
+    "settings_global_filter_all": "Everyone",
+    "settings_global_filter_staff": "Staff only",
+    "settings_global_filter_friends": "Friends only",
+    "settings_show_chat": "Show global chat",
+    "inspect_inventory_title": "{0} inventory · snapshot",
+    "inspect_ender_title": "{0} ender chest · snapshot",
+    "inspect_offline": "<#eb3434>This player is offline.",
+    "inspect_exempt": "<#eb3434>You cannot inspect this player.",
+    "kick_prohibited_mod": "<#eb3434>A prohibited client modification was detected. Remove it before reconnecting."
 }

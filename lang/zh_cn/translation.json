@@ -640,5 +640,16 @@
     "kill_dialog_warning": "<#eb3434>确定要结束自己的生命吗？<#c5cdd9>你的物品可能会按照服务器规则掉落。",
     "kill_dialog_confirm": "确认",
     "kill_dialog_cancel": "取消",
-    "chat_records_line_global": "<#c5cdd9>[{0}] <#fcc603>[{1}] <#c5cdd9>→ {2}"
+    "chat_records_line_global": "<#c5cdd9>[{0}] <#fcc603>[{1}] <#c5cdd9>→ {2}",
+    "language_change_failed": "<#eb3434>语言切换失败，请稍后重试。",
+    "settings_global_filter": "全局聊天过滤",
+    "settings_global_filter_all": "全部玩家",
+    "settings_global_filter_staff": "仅管理员",
+    "settings_global_filter_friends": "仅好友",
+    "settings_show_chat": "显示全局聊天",
+    "inspect_inventory_title": "{0} 的背包 · 快照",
+    "inspect_ender_title": "{0} 的末影箱 · 快照",
+    "inspect_offline": "<#eb3434>该玩家当前不在线。",
+    "inspect_exempt": "<#eb3434>你无法查看该玩家的物品。",
+    "kick_prohibited_mod": "<#eb3434>检测到违规客户端模组，请移除后重新连接。"
 }
