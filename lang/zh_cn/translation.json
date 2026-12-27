@@ -160,7 +160,7 @@
     "moderation_punish_title": "<#03fcb1>处罚管理",
     "moderation_target": "<#c5cdd9>目标玩家：<white>{0}<#c5cdd9>",
     "moderation_type_warn": "警告",
-    "moderation_warn_notice": "<#fcc603>你收到了警告。<white>原因：<#fcc603>{0}<white> · 编号：<#fcc603>{1}",
+    "moderation_warn_notice": "\n<#fcc603>你收到了 Minewinter 服务器的警告！\n\n<white>原因：<#c5cdd9>{0}\n\n<white>处罚编号：<#fcc603>{1}\n\n<#c5cdd9>请遵守服务器规则。\n",
     "moderation_type_mute": "禁言",
     "moderation_type_ban": "封禁",
     "moderation_reason": "处罚原因",

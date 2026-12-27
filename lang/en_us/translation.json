@@ -160,7 +160,7 @@
     "moderation_punish_title": "<#03fcb1>Punishment management",
     "moderation_target": "<#c5cdd9>Player: <white>{0}<#c5cdd9>",
     "moderation_type_warn": "Warn",
-    "moderation_warn_notice": "<#fcc603>You received a warning. <white>Reason: <#fcc603>{0}<white> · ID: <#fcc603>{1}",
+    "moderation_warn_notice": "\n<#fcc603>You have received a warning on Minewinter!\n\n<white>Reason: <#c5cdd9>{0}\n\n<white>Punishment ID: <#fcc603>{1}\n\n<#c5cdd9>Please follow the server rules.\n",
     "moderation_type_mute": "Mute",
     "moderation_type_ban": "Ban",
     "moderation_reason": "Reason",
