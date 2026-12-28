@@ -1,0 +1,11 @@
+{
+    "locale": "ja_jp",
+    "display_name": "日本語",
+    "aliases": [
+        "ja",
+        "ja-JP",
+        "Japanese",
+        "日本語"
+    ],
+    "priority": 5
+}
