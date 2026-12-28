@@ -1,4 +1,5 @@
 {
+    "market_loading": "<#c5cdd9>正在載入市場…",
     "market_auto_claim_pending": "<#fcc603>正在確認物品交付狀態，請稍後檢視 /marketclaim 或聯絡管理員。",
     "market_auto_claim_fallback": "<#fcc603>物品無法自動放入背包，請使用 /marketclaim 領取。",
     "market_auto_claim_success": "<#c2fc03>市場物品已放入背包。",
@@ -646,6 +647,10 @@
         "<reset><#c5cdd9>數量：<white>{0}",
         "<reset>",
         "<reset><#03fcb1>點選退回待領取列表"
+    ],
+    "market_price_overlay_lore": [
+        "<reset><#c5cdd9>系統回收價: <#fff308>{0} 金幣 / 個",
+        "<reset><#c5cdd9>玩家最高買價: <#fff308>{1} 金幣 / 個"
     ],
     "market_price_item_lore": [
         "<reset><#c5cdd9>收購單價：<#fcc603><#fff308>{0} 金幣<#fcc603>",

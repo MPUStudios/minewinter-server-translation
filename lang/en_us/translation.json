@@ -1,4 +1,5 @@
 {
+    "market_loading": "<#c5cdd9>Loading market…",
     "market_auto_claim_pending": "<#fcc603>Delivery status is being checked. Check /marketclaim later or contact staff.",
     "market_auto_claim_fallback": "<#fcc603>The item could not be delivered automatically; use /marketclaim to collect it.",
     "market_auto_claim_success": "<#c2fc03>Your market item was delivered to your inventory.",
@@ -646,6 +647,10 @@
         "<reset><#c5cdd9>Quantity: <white>{0}",
         "<reset>",
         "<reset><#03fcb1>Click to move to your claims"
+    ],
+    "market_price_overlay_lore": [
+        "<reset><#c5cdd9>System buyback: <#fff308>{0} coins each",
+        "<reset><#c5cdd9>Highest player buy order: <#fff308>{1} coins each"
     ],
     "market_price_item_lore": [
         "<reset><#c5cdd9>Buyback price: <#fcc603><#fff308>{0} coins<#fcc603> each",

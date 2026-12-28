@@ -1,4 +1,5 @@
 {
+    "market_loading": "<#c5cdd9>マーケットを読み込み中…",
     "market_auto_claim_pending": "<#fcc603>配達状況を確認中です。後ほど /marketclaim を確認するか、管理者にお問い合わせください。",
     "market_auto_claim_fallback": "<#fcc603>アイテムを自動で届けられませんでした。 /marketclaim で受け取ってください。",
     "market_auto_claim_success": "<#c2fc03>マーケットのアイテムをインベントリに届けました。",
@@ -646,6 +647,10 @@
         "<reset><#c5cdd9>数量：<white>{0}",
         "<reset>",
         "<reset><#03fcb1>クリックして請求に移動します"
+    ],
+    "market_price_overlay_lore": [
+        "<reset><#c5cdd9>システム買取価格: <#fff308>{0} コイン / 個",
+        "<reset><#c5cdd9>プレイヤー最高買取価格: <#fff308>{1} コイン / 個"
     ],
     "market_price_item_lore": [
         "<reset><#c5cdd9>買い戻し価格：<#fcc603><#fff308>{0} コイン<#fcc603>（1株あたり）",
