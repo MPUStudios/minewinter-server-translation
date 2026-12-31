@@ -21,10 +21,10 @@
     "spark_shop_rotation": "<#c2fc03>The spark shop rotation has changed.",
     "help_qq": "<#c5cdd9>Official QQ group: <#03fcb1>{0}",
     "settings_death_messages": "Show player death messages",
-    "settings_follow_deaths": "Followed player deaths",
+
     "settings_follow_kills": "Followed player kills",
     "settings_follow_listings": "Followed player auctions",
-    "social_follow_death": "<#c5cdd9>{0}<#c5cdd9>, a player you follow, died.",
+
     "social_follow_kill": "<#c5cdd9>{0}<#c5cdd9>, a player you follow, killed {1}<#c5cdd9>.",
     "social_follow_listing": "<#c5cdd9>{0}<#c5cdd9>, a player you follow, listed an auction for <#fff308>{1} coins<#c5cdd9>.",
     "social_followers_button": "My followers",
@@ -246,6 +246,7 @@
     "global_filter_all": "<#03fcb1>Global chat shows everyone.",
     "global_filter_staff": "<#03fcb1>Global chat shows administrators only.",
     "global_filter_friends": "<#03fcb1>Global chat shows friends only.",
+    "global_filter_following": "<#03fcb1>Global chat shows followed players only.",
     "global_filter_error": "<#eb3434>Could not save chat settings.",
     "friend_action_add": "Add friend",
     "friend_self": "<#eb3434>You cannot add yourself.",
@@ -809,6 +810,7 @@
     "settings_global_filter_all": "<#c2fc03>Everyone",
     "settings_global_filter_staff": "<#fcc603>Staff only",
     "settings_global_filter_friends": "<#03fcb1>Friends only",
+    "settings_global_filter_following": "<#03fcb1>Following only",
     "settings_show_chat": "Show global chat",
     "inspect_inventory_title": "{0} inventory · snapshot",
     "inspect_ender_title": "{0} ender chest · snapshot",

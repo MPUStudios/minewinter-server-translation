@@ -21,10 +21,10 @@
     "spark_shop_rotation": "<#c2fc03>スパークショップのローテーションが変更されました。",
     "help_qq": "<#c5cdd9>公式 QQ グループ：<#03fcb1>{0}",
     "settings_death_messages": "プレイヤーの死亡メッセージ",
-    "settings_follow_deaths": "フォロー中の死亡通知",
+
     "settings_follow_kills": "フォロー中のキル通知",
     "settings_follow_listings": "フォロー中の出品通知",
-    "social_follow_death": "<#c5cdd9>フォロー中の {0}<#c5cdd9> が死亡しました。",
+
     "social_follow_kill": "<#c5cdd9>フォロー中の {0}<#c5cdd9> が {1}<#c5cdd9> を倒しました。",
     "social_follow_listing": "<#c5cdd9>フォロー中の {0}<#c5cdd9> が <#fff308>{1} コイン<#c5cdd9>で出品しました。",
     "social_followers_button": "フォロワー",
@@ -246,6 +246,7 @@
     "global_filter_all": "<#03fcb1>グローバルチャットには全員が表示されます。",
     "global_filter_staff": "<#03fcb1>グローバルチャットには管理者のみが表示されます。",
     "global_filter_friends": "<#03fcb1>グローバルチャットには、友達のみが表示されます。",
+    "global_filter_following": "<#03fcb1>グローバルチャットにはフォロー中のプレイヤーのみ表示します。",
     "global_filter_error": "<#eb3434>チャット設定を保存できませんでした。",
     "friend_action_add": "友達を追加",
     "friend_self": "<#eb3434>ご自身を追加することはできません。",
@@ -809,6 +810,7 @@
     "settings_global_filter_all": "<#c2fc03>全員",
     "settings_global_filter_staff": "<#fcc603>スタッフのみ",
     "settings_global_filter_friends": "<#03fcb1>友達のみ",
+    "settings_global_filter_following": "<#03fcb1>フォロー中のみ",
     "settings_show_chat": "グローバルチャットを表示",
     "inspect_inventory_title": "{0} インベントリ · スナップショット",
     "inspect_ender_title": "{0} エンダードラゴンのチェスト · スナップショット",

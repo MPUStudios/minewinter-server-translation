@@ -21,10 +21,10 @@
     "spark_shop_rotation": "<#c2fc03>火花商店輪換已更新。",
     "help_qq": "<#c5cdd9>官方 QQ 群：<#03fcb1>{0}",
     "settings_death_messages": "顯示玩家死亡訊息",
-    "settings_follow_deaths": "關注玩家死亡通知",
+
     "settings_follow_kills": "關注玩家擊殺通知",
     "settings_follow_listings": "關注玩家拍賣通知",
-    "social_follow_death": "<#c5cdd9>你關注的 {0}<#c5cdd9> 死亡了。",
+
     "social_follow_kill": "<#c5cdd9>你關注的 {0}<#c5cdd9> 擊殺了 {1}<#c5cdd9>。",
     "social_follow_listing": "<#c5cdd9>你關注的 {0}<#c5cdd9> 在拍賣場上架物品，價格 <#fff308>{1} 金幣<#c5cdd9>。",
     "social_followers_button": "我的關注者",
@@ -246,6 +246,7 @@
     "global_filter_all": "<#03fcb1>全域性聊天不過濾。",
     "global_filter_staff": "<#03fcb1>全域性聊天僅顯示管理員訊息。",
     "global_filter_friends": "<#03fcb1>全域性聊天僅顯示好友訊息。",
+    "global_filter_following": "<#03fcb1>全域聊天只顯示你追蹤的玩家。",
     "global_filter_error": "<#eb3434>聊天設定儲存失敗。",
     "friend_action_add": "新增好友",
     "friend_self": "<#eb3434>不能新增自己。",
@@ -809,6 +810,7 @@
     "settings_global_filter_all": "<#c2fc03>全部玩家",
     "settings_global_filter_staff": "<#fcc603>僅管理員",
     "settings_global_filter_friends": "<#03fcb1>僅好友",
+    "settings_global_filter_following": "<#03fcb1>僅追蹤的玩家",
     "settings_show_chat": "顯示全域性聊天",
     "inspect_inventory_title": "{0} 的揹包 · 快照",
     "inspect_ender_title": "{0} 的末影箱 · 快照",
