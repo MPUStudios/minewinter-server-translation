@@ -434,7 +434,7 @@
     "gamemode_changed_other": "<#c2fc03>You have changed <white>{0}<#c2fc03>'s game mode.",
     "gamemode_changed_self": "<#fcc603>Your game mode has been changed to <white>{0}<#fcc603>.",
     "tablist_header": "<newline><gradient:#2684ff:#77b1fc>{0} SMP<reset><newline><#c5cdd9>  A survival community · Endless possibilities, endless creativity  <newline>",
-    "tablist_footer": "<newline><newline><#03fcb1>{0} <#c5cdd9>Players online   |   <#03fcb1>minewinter.net   <#c5cdd9>|   <#03fcb1>Discord <#c5cdd9>Minewinter<newline>",
+    "tablist_footer": "<newline><#03fcb1>{0} <#c5cdd9>Players online   |   <#03fcb1>minewinter.net   <#c5cdd9>|   <#03fcb1>Discord <#c5cdd9>Minewinter<newline>",
     "vanish_enabled": "<#c2fc03>Vanish mode enabled.",
     "vanish_disabled": "<#c2fc03>Vanish mode disabled.",
     "vanish_enabled_staff": "<#c5cdd9>{0} <#c5cdd9>enabled vanish mode.",
