@@ -65,6 +65,7 @@
     "guide_safety": "<#c5cdd9>アカウントを安全に保ちましょう。戦闘ログアウトは死亡とみなされます。",
     "guide_commands": "<#c5cdd9>ホームには /home を、設定には /settings を使用してください。",
     "guide_market": "<#c5cdd9>取引には /sell 、 /orders 、 /ah を使用してください。スパークショップには /sparkshop を使用してください。",
+    "guide_community": "<#c5cdd9>/qq で QQ グループ番号、/discord で Discord の招待リンクを確認できます。",
     "guide_help": "<#c5cdd9>このガイドを再度表示するには、 /help を使用してください。 /report でスタッフに連絡する",
     "cosmetic_updated": "<#c2fc03>コスメティック設定が更新されました。",
     "hat_invalid": "<#eb3434>メインハンドにアイテムを1つ持ち、最初にバインディングヘルメットを外してください。",

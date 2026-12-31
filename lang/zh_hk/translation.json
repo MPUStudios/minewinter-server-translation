@@ -65,6 +65,7 @@
     "guide_safety": "<#c5cdd9>請保護好帳號。戰鬥中退出將判定為死亡。",
     "guide_commands": "<#c5cdd9>使用 /home 管理家，使用 /settings 調整設置。",
     "guide_market": "<#c5cdd9>使用 /sell、/orders 和 /ah 交易。使用 /sparkshop 打開火花商店。",
+    "guide_community": "<#c5cdd9>使用 /qq 查看 QQ 群號，使用 /discord 取得 Discord 邀請連結。",
     "guide_help": "<#c5cdd9>使用 /help 隨時查看引導。使用 /report 聯繫管理團隊。",
     "cosmetic_updated": "<#c2fc03>外觀設置已更新。",
     "hat_invalid": "<#eb3434>請在主手持有一個物品，並先取下綁定詛咒頭盔。",

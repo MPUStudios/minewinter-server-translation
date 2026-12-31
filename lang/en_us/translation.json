@@ -65,6 +65,7 @@
     "guide_safety": "<#c5cdd9>Keep your account secure. Combat logging counts as a death.",
     "guide_commands": "<#c5cdd9>Use /home for homes and /settings for preferences.",
     "guide_market": "<#c5cdd9>Use /sell, /orders and /ah for trading. Use /sparkshop for the spark shop.",
+    "guide_community": "<#c5cdd9>Use /qq to see the QQ group number and /discord to get the Discord invite.",
     "guide_help": "<#c5cdd9>Use /help to see this guide again. Contact staff with /report.",
     "cosmetic_updated": "<#c2fc03>Cosmetic setting updated.",
     "hat_invalid": "<#eb3434>Hold one item in your main hand and remove any binding helmet first.",
