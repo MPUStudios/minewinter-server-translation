@@ -418,7 +418,7 @@
     "gamemode_changed_other": "<#c2fc03>你已更改 <white>{0}<#c2fc03> 的遊戲模式。",
     "gamemode_changed_self": "<#fcc603>你的遊戲模式已更改為 <white>{0}<#fcc603>。",
     "tablist_header": "<newline><gradient:#2684ff:#77b1fc>{0} Survival<reset><newline><#c5cdd9>綜合生存社群 · 無限潛力，無限創造<newline>",
-    "tablist_footer": "<newline><newline>   <#03fcb1>{0} <#c5cdd9>在線玩家   |   <#03fcb1>minewinter.net   <#c5cdd9>|   <#03fcb1>QQ <#c5cdd9>1070510963   <newline>",
+    "tablist_footer": "<newline><newline>  <#03fcb1>{0} <#c5cdd9>在線玩家   |   <#03fcb1>minewinter.net   <#c5cdd9>|   <#03fcb1>Discord <#c5cdd9>Minewinter  <newline>",
     "vanish_enabled": "<#c2fc03>隱身模式已啓用。",
     "vanish_disabled": "<#c2fc03>隱身模式已禁用。",
     "vanish_enabled_staff": "<#c5cdd9>{0} <#c5cdd9>啓用了隱身模式。",

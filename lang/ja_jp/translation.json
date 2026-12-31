@@ -418,7 +418,7 @@
     "gamemode_changed_other": "<#c2fc03>あなたは<white>{0}<#c2fc03>のゲームモードを変更しました。",
     "gamemode_changed_self": "<#fcc603>あなたのゲームモードが<white>{0}<#fcc603>に変更されました。",
     "tablist_header": "<newline><gradient:#2684ff:#77b1fc>{0} Survival<reset><newline><#c5cdd9>サバイバルコミュニティ · 無限の可能性、無限の創造<newline>",
-    "tablist_footer": "<newline><newline>   <#03fcb1>{0} <#c5cdd9>オンライン   |   <#03fcb1>minewinter.net   <#c5cdd9>|   <#03fcb1>QQ <#c5cdd9>1070510963   <newline>",
+    "tablist_footer": "<newline><newline>  <#03fcb1>{0} <#c5cdd9>オンライン   |   <#03fcb1>minewinter.net   <#c5cdd9>|   <#03fcb1>Discord <#c5cdd9>Minewinter  <newline>",
     "vanish_enabled": "<#c2fc03>バニッシュモードが有効になりました。",
     "vanish_disabled": "<#c2fc03>バニッシュモードが無効になりました。",
     "vanish_enabled_staff": "<#c5cdd9>{0} <#c5cdd9>バニッシュモードを有効にしました。",
