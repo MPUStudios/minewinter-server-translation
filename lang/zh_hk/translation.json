@@ -648,6 +648,11 @@
         "<reset>",
         "<reset><#03fcb1>點擊退回待領取列表"
     ],
+    "line_dialog_title": "切換線路",
+    "line_dialog_body": "請選擇適合你的連線線路，切換時將重新連接伺服器。",
+    "line_china": "中國線路",
+    "line_global": "全球線路",
+    "line_unavailable": "<#eb3434>該線路尚未設定，請稍後再試",
     "market_price_overlay_lore": [
         "<reset><#c5cdd9>系統回收價: <#fff308>{0} 金幣 / 個",
         "<reset><#c5cdd9>玩家最高買價: <#fff308>{1} 金幣 / 個"

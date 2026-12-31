@@ -648,6 +648,11 @@
         "<reset>",
         "<reset><#03fcb1>点击退回待领取列表"
     ],
+    "line_dialog_title": "切换线路",
+    "line_dialog_body": "请选择适合你的连接线路，切换时将重新连接服务器。",
+    "line_china": "中国线路",
+    "line_global": "全球线路",
+    "line_unavailable": "<#eb3434>该线路暂未配置，请稍后再试",
     "market_price_overlay_lore": [
         "<reset><#c5cdd9>系统回收价: <#fff308>{0} 金币 / 个",
         "<reset><#c5cdd9>玩家最高买价: <#fff308>{1} 金币 / 个"

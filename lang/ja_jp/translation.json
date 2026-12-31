@@ -648,6 +648,11 @@
         "<reset>",
         "<reset><#03fcb1>クリックして請求に移動します"
     ],
+    "line_dialog_title": "接続ルートの切り替え",
+    "line_dialog_body": "接続しやすいルートを選んでください。切り替えるとサーバーに再接続します。",
+    "line_china": "中国ルート",
+    "line_global": "グローバルルート",
+    "line_unavailable": "<#eb3434>このルートはまだ設定されていません",
     "market_price_overlay_lore": [
         "<reset><#c5cdd9>システム買取価格: <#fff308>{0} コイン / 個",
         "<reset><#c5cdd9>プレイヤー最高買取価格: <#fff308>{1} コイン / 個"

@@ -648,6 +648,11 @@
         "<reset>",
         "<reset><#03fcb1>Click to move to your claims"
     ],
+    "line_dialog_title": "Choose a connection",
+    "line_dialog_body": "Choose the route that gives you the best connection. You will reconnect to the server.",
+    "line_china": "China route",
+    "line_global": "Global route",
+    "line_unavailable": "<#eb3434>This route is not configured yet",
     "market_price_overlay_lore": [
         "<reset><#c5cdd9>System buyback: <#fff308>{0} coins each",
         "<reset><#c5cdd9>Highest player buy order: <#fff308>{1} coins each"
