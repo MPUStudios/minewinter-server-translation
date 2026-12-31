@@ -693,6 +693,8 @@
     ],
     "line_dialog_title": "Choose a connection",
     "line_dialog_body": "<#c5cdd9>Choose the route that gives you the best connection. You will reconnect to the server.",
+    "line_current": "<#c5cdd9>Current connection: <#03fcb1>{0}",
+    "line_current_unknown": "<#c5cdd9>Unable to identify your current connection. Choose a route with <#03fcb1>/line",
     "line_china": "China route",
     "line_global": "Global route",
     "line_address_unconfigured": "Not configured",

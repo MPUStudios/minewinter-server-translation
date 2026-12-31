@@ -693,6 +693,8 @@
     ],
     "line_dialog_title": "切换线路",
     "line_dialog_body": "<#c5cdd9>请选择适合你的连接线路，切换时将重新连接服务器。",
+    "line_current": "<#c5cdd9>当前连接线路：<#03fcb1>{0}",
+    "line_current_unknown": "<#c5cdd9>无法识别当前连接线路，可使用以下命令选择线路：<#03fcb1>/line",
     "line_china": "中国线路",
     "line_global": "全球线路",
     "line_address_unconfigured": "未配置",

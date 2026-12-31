@@ -693,6 +693,8 @@
     ],
     "line_dialog_title": "接続ルートの切り替え",
     "line_dialog_body": "<#c5cdd9>接続しやすいルートを選んでください。切り替えるとサーバーに再接続します。",
+    "line_current": "<#c5cdd9>現在の接続先：<#03fcb1>{0}",
+    "line_current_unknown": "<#c5cdd9>接続先を判別できません。接続先を選択するには <#03fcb1>/line<#c5cdd9> を実行してください。",
     "line_china": "中国ルート",
     "line_global": "グローバルルート",
     "line_address_unconfigured": "未設定",
