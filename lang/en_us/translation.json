@@ -1,4 +1,11 @@
 {
+    "announcement_tip_report": "<#03fcb1>[Tip] <#c5cdd9>Use /report to report a player.",
+    "announcement_tip_qq": "<#03fcb1>[Tip] <#c5cdd9>Use /qq to view our QQ group number.",
+    "announcement_tip_discord": "<#03fcb1>[Tip] <#c5cdd9>Use /discord to join our Discord community.",
+    "announcement_tip_store": "<#03fcb1>[Tip] <#c5cdd9>Use /store to visit our online store.",
+    "announcement_tip_sparkshop": "<#03fcb1>[Tip] <#c5cdd9>Use /sparkshop to open the Spark Shop.",
+    "guide_website": "<#c5cdd9>Use /website to visit our website.",
+    "guide_store": "<#c5cdd9>Use /store to visit our online store.",
     "admin_broadcast_header": "<#03fcb1>[Admin Broadcast]",
     "announcement_tip_menu": "<#03fcb1>[Tip] <#c5cdd9>Use /menu to open the main menu.",
     "announcement_tip_help": "<#03fcb1>[Tip] <#c5cdd9>Use /help to view useful commands.",

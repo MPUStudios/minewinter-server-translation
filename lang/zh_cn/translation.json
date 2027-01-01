@@ -1,4 +1,11 @@
 {
+    "announcement_tip_report": "<#03fcb1>[小贴士] <#c5cdd9>使用 /report 举报玩家。",
+    "announcement_tip_qq": "<#03fcb1>[小贴士] <#c5cdd9>使用 /qq 查看玩家社区 QQ 群号。",
+    "announcement_tip_discord": "<#03fcb1>[小贴士] <#c5cdd9>使用 /discord 加入我们的 Discord 社区。",
+    "announcement_tip_store": "<#03fcb1>[小贴士] <#c5cdd9>使用 /store 访问我们的在线商店。",
+    "announcement_tip_sparkshop": "<#03fcb1>[小贴士] <#c5cdd9>使用 /sparkshop 打开火花商店。",
+    "guide_website": "<#c5cdd9>使用 /website 访问我们的网站。",
+    "guide_store": "<#c5cdd9>使用 /store 访问我们的在线商店。",
     "admin_broadcast_header": "<#03fcb1>[Admin Broadcast]",
     "announcement_tip_menu": "<#03fcb1>[小贴士] <#c5cdd9>使用 /menu 打开综合菜单。",
     "announcement_tip_help": "<#03fcb1>[小贴士] <#c5cdd9>使用 /help 查看常用指令。",

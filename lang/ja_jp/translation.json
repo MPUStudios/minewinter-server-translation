@@ -1,4 +1,11 @@
 {
+    "announcement_tip_report": "<#03fcb1>[ヒント] <#c5cdd9>/report でプレイヤーを通報できます。",
+    "announcement_tip_qq": "<#03fcb1>[ヒント] <#c5cdd9>/qq で QQ グループ番号を確認できます。",
+    "announcement_tip_discord": "<#03fcb1>[ヒント] <#c5cdd9>/discord で Discord コミュニティに参加できます。",
+    "announcement_tip_store": "<#03fcb1>[ヒント] <#c5cdd9>/store でオンラインストアを開けます。",
+    "announcement_tip_sparkshop": "<#03fcb1>[ヒント] <#c5cdd9>/sparkshop でスパークショップを開けます。",
+    "guide_website": "<#c5cdd9>/website でウェブサイトを開けます。",
+    "guide_store": "<#c5cdd9>/store でオンラインストアを開けます。",
     "admin_broadcast_header": "<#03fcb1>[Admin Broadcast]",
     "announcement_tip_menu": "<#03fcb1>[ヒント] <#c5cdd9>/menu でメインメニューを開けます。",
     "announcement_tip_help": "<#03fcb1>[ヒント] <#c5cdd9>/help で便利なコマンドを確認できます。",
