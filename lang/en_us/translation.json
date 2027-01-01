@@ -59,6 +59,8 @@
     "settings_language": "Language",
     "help_link_unavailable": "<#eb3434>This link is not configured.",
     "help_link": "<#03fcb1>{0}",
+    "help_website": "\n<#c2fc03>Visit our website. <#c2fc03>» <white>{0}\n",
+    "help_rules": "\n<#c2fc03>Read our rules. <#c2fc03>» <white>{0}\n",
     "help_ping": "<#c5cdd9>Your ping: {0} ms",
     "help_status": "<#c5cdd9>Players online: {0}/{1}",
     "guide_rules": "<#c5cdd9>Read the rules with /rules.",

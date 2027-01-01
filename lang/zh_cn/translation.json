@@ -59,6 +59,8 @@
     "settings_language": "语言",
     "help_link_unavailable": "<#eb3434>此链接尚未配置。",
     "help_link": "<#03fcb1>{0}",
+    "help_website": "\n<#c2fc03>访问我们的网站。 <#c2fc03>» <white>{0}\n",
+    "help_rules": "\n<#c2fc03>阅读服务器规则。 <#c2fc03>» <white>{0}\n",
     "help_ping": "<#c5cdd9>你的延迟：{0} 毫秒",
     "help_status": "<#c5cdd9>在线人数：{0}/{1}",
     "guide_rules": "<#c5cdd9>使用 /rules 查看服务器规则。",

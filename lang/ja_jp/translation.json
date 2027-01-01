@@ -59,6 +59,8 @@
     "settings_language": "言語",
     "help_link_unavailable": "<#eb3434>このリンクは設定されていません。",
     "help_link": "<#03fcb1>{0}",
+    "help_website": "\n<#c2fc03>ウェブサイトをご覧ください。 <#c2fc03>» <white>{0}\n",
+    "help_rules": "\n<#c2fc03>サーバールールをお読みください。 <#c2fc03>» <white>{0}\n",
     "help_ping": "<#c5cdd9>あなたのping：{0} ms",
     "help_status": "<#c5cdd9>オンラインプレイヤー：{0}/{1}",
     "guide_rules": "<#c5cdd9>/rules.と一緒にルールを読む",

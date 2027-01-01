@@ -59,6 +59,8 @@
     "settings_language": "語言",
     "help_link_unavailable": "<#eb3434>此連結尚未配置。",
     "help_link": "<#03fcb1>{0}",
+    "help_website": "\n<#c2fc03>造訪我們的網站。 <#c2fc03>» <white>{0}\n",
+    "help_rules": "\n<#c2fc03>閱讀伺服器規則。 <#c2fc03>» <white>{0}\n",
     "help_ping": "<#c5cdd9>你的延遲：{0} 毫秒",
     "help_status": "<#c5cdd9>線上人數：{0}/{1}",
     "guide_rules": "<#c5cdd9>使用 /rules 檢視伺服器規則。",
